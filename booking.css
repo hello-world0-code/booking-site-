@@ -1,7 +1,6 @@
 .box {
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
 }
 
 body {
@@ -10,22 +9,16 @@ body {
     background: rgb(19, 18, 18);
 }
 
-.header {
+.top-nav {
     display: flex;
     justify-content: space-between;
-    align-items: center;
-    padding: 5%;
-    background: rgba(black, black, black, alpha);
-    color: #f0e8e8;
-    margin-top: 15px;
-
 }
 
 .header-logo {
-    font-size: small;
+    font-size: 10px;
     font-weight: bold;
     color: #f4b400;
-    margin-top: 15px;
+    width: 300px;
 }
 
 .flex-box-heading {
@@ -33,19 +26,13 @@ body {
     align-items: center;
     color: #f0edee;
     padding: 15px;
-    margin-left: 300px;
-    padding-left: 300px;
-    margin-bottom: 30px;
-
-
+    gap: 5px;
 }
 
 .flex-box-item {
     font-family: Arial, Helvetica, sans-serif;
-    font-size: 16px;
+    font-size: 17px;
     background-color: #0c0b0c;
-    margin-left: 100px;
-
 }
 
 .hero {
@@ -60,15 +47,16 @@ body {
     padding: 20px;
 }
 
-.h1,h2,h3
-p {
+.h1,
+h2,
+h3 p {
     font-size: 16px;
     margin-bottom: 10px;
     color: #0c0b0c;
 }
 
 .services {
-    padding: 50px ;
+    padding: 50px;
     text-align: center;
     background: #f4f4f4;
     color: #0c0b0c;
@@ -83,25 +71,25 @@ p {
 
 
 .services-container {
-  display: flex;
-  justify-content: center;
-  align-items: center;     
-  flex-wrap: wrap;         
-  gap: 20px;               
-  padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 20px;
 }
 
 
 .service-card {
-  background: rgb(15, 15, 15);
-  color: #eee7ee;
-  width: 250px; 
-  padding: 20px;
-  margin: 0; 
-  border-radius: 12px;
-  text-align: center;
+    background: rgb(15, 15, 15);
+    color: #eee7ee;
+    width: 250px;
+    padding: 20px;
+    margin: 0;
+    border-radius: 12px;
+    text-align: center;
 }
-    
+
 
 
 .booking {
@@ -127,7 +115,7 @@ form {
 form input,
 form select {
     background: #fff;
-    color: #333
+    color: #333;
 }
 
 form button {
@@ -159,36 +147,8 @@ footer {
 }
 
 
-@media(max-width: 768px) {
-    .header {
-        flex-direction: column;
-        text-align: center;
-    }
-
-    .flex-box-heading {
-        margin-top: 10px;
-    }
-
+@media (max-width:768px) {
     .flex-box-item {
-        margin-top: 10px;
+        font-size: 10px;
     }
-
-    .hero {
-        font-size: 20px;
-    }
-
-    .services {
-        width:800px;
-    }
-}
-
-@media(max-width: 480px) {
-    .flex-box-item {
-        display: block;
-        margin: 0%;
-    }
-    .hero{
-        padding:50px
-    }
-
 }
